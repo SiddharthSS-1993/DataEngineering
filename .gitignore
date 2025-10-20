@@ -1,0 +1,10 @@
+DataEngineering/
+!*/
+
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+
+
